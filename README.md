@@ -40,3 +40,6 @@ plt.show()
 
 ## Next step
 Add edge weights from activity values and compare community detection methods.
+
+## Where to Learn Next
+If you want to apply these methods in structured pharma projects, compare self-paced paths in [Capsule Courses](https://www.pharmaleap.in/courses) and cohort-based mentoring in [Live Courses](https://www.pharmaleap.in/live-classes).
